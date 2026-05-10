@@ -1,0 +1,19 @@
+# Java
+*.class
+bin/
+*.jar
+!com.jgoodies.common_1.8.1.v20240327-0800.jar
+!com.jgoodies.forms_1.9.0.v20240327-0800.jar
+
+# Sensitive data
+conf.properties
+
+# Eclipse
+.metadata/
+.settings/
+.classpath
+.project
+
+# OS
+Thumbs.db
+.DS_Store
