@@ -125,12 +125,10 @@ public class PretDao implements Idao<Pret> {
         try {
             Connection c = SingletonConnection.getInstance();
             PreparedStatement ps = c.prepareStatement(query);
-
-            // ✅ SAFE null check
             if (p.getDateRetour() != null) {
                 ps.setDate(1, new java.sql.Date(p.getDateRetour().getTime()));
             } else {
-                ps.setDate(1, null); // or System date if you prefer
+                ps.setDate(1, null); 
             }
 
             ps.setInt(2, p.getId());
